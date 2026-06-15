@@ -1,0 +1,12 @@
+[project]
+name = "kernelgen-challenge-9-task3-silu-quant"
+version = "0.1.0"
+description = "Stable KernelGen Challenge 9 Task 3 source snapshot"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

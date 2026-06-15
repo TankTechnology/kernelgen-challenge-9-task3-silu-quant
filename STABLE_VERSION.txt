@@ -1,0 +1,11 @@
+KernelGen Challenge 9 Task 3 stable source snapshot
+
+Source workspace: /home/ubuntu/xaj/Program/vibeOperator/cc-task3-driven
+Exported solution.py commit: b13093a
+Submission: sub_e8229df252bc
+Platform pass count: 7/7
+Average speedup: about 10.46x
+
+This repository intentionally exports the stable submitted solution rather than
+the later dirty working-tree experiments in cc-task3-driven.
+
